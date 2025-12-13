@@ -9,6 +9,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 import authRoutes from './routes/authRoutes';
+import projectRoutes from './routes/projectRoutes';
 
 // Middlewares
 app.use(cors());
@@ -17,6 +18,7 @@ app.use(morgan('dev'));
 
 // Routes
 app.use('/api/auth', authRoutes);
+app.use('/api/projects', projectRoutes);
 
 // Routes
 app.get('/', (req, res) => {
