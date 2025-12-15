@@ -3,6 +3,8 @@
 @tailwind utilities;
 
 /* Custom Base Styles */
-body {
-  @apply bg-gray-50 text-gray-900 antialiased;
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+  }
 }
